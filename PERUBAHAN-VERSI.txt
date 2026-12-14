@@ -1,0 +1,10 @@
+MUSIC NM — CATATAN PAKET
+
+- Identitas aplikasi dan namespace internal menggunakan MUSIC NM.
+- Folder aplikasi menggunakan `music-nm/`.
+- Jalur PWA/service worker dibuat relatif terhadap lokasi modul aplikasi, agar sesuai dengan GitHub Pages pada repository project site.
+- Pengaturan dan Library browser dari namespace sebelumnya dimigrasikan ke namespace MUSIC NM saat aplikasi dibuka.
+- Database audio, metadata Library, dan arsip bukti browser dicoba untuk dimigrasikan sebelum aplikasi utama dimuat.
+- Upload Cover file lokal menggunakan jalur langsung Kie.ai/SunoAPI.org; kelayakan CORS perlu diuji dari origin GitHub Pages sebenarnya.
+- Apiframe Cover memakai track yang berasal dari Apiframe dan sudah ada di Library.
+- Tidak ada Worker Cloudflare yang dibutuhkan oleh paket statis ini.

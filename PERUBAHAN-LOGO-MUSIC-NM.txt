@@ -1,0 +1,10 @@
+PERUBAHAN LOGO MUSIC NM
+
+- Logo aplikasi diganti menggunakan gambar logo yang diberikan pengguna.
+- Logo sidebar dan banner pemasangan diperbarui.
+- Ikon favicon, Apple Touch Icon, dan ikon PWA 192/512/maskable diperbarui.
+- File sumber logo disimpan sebagai music-nm/music-nm-logo-source.png.
+- URL aset diberi versi baru (?v=2) untuk membantu menghindari cache logo lama.
+- Nama file dan jalur folder aplikasi tetap dipertahankan agar kompatibilitas tidak berubah.
+
+Pengujian: pemeriksaan sintaks JavaScript dan integritas ZIP. Pengujian tampilan langsung pada GitHub Pages belum dilakukan.

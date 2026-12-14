@@ -1,0 +1,16 @@
+/* MUSIC NM V8 — Cover audio settings disclosure */
+.zu-cover-audio-section{display:flex;flex-direction:column;gap:.5rem;margin-top:.75rem;}
+.zu-cover-audio-toggle{width:100%;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.7rem .95rem;border:1px solid var(--border-strong,rgba(36,216,255,.35));border-radius:12px;background:linear-gradient(145deg,rgba(36,216,255,.08),rgba(102,80,255,.09) 55%,rgba(240,68,209,.06));color:var(--text);cursor:pointer;text-align:left;}
+.zu-cover-audio-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.zu-cover-audio-toggle__status{margin-left:auto;color:var(--text-mute);font-size:.72rem;font-weight:600;}
+.zu-cover-audio-toggle__chevron{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font-size:1.1rem;font-weight:700;line-height:1;}
+.zu-cover-audio-controls{margin-top:0;}
+
+/* MUSIC NM — selector model vokal Solo/Duet */
+.zu-vocal-mode-compact{margin:12px 0 10px;padding:12px;border:1px solid rgba(212,175,55,.34);border-radius:14px;background:linear-gradient(135deg,rgba(79,43,125,.18),rgba(212,175,55,.07))}
+.zu-vocal-mode-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px}
+.zu-vocal-mode-btn{min-height:40px;border:1px solid rgba(185,151,236,.42);border-radius:10px;background:rgba(45,27,73,.68);color:inherit;font:inherit;font-weight:700;cursor:pointer;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+.zu-vocal-mode-btn:hover{border-color:#d4af37;transform:translateY(-1px)}
+.zu-vocal-mode-btn--on{border-color:#d4af37;background:linear-gradient(135deg,#7042a8,#d4af37);color:#1d1430;box-shadow:0 0 0 1px rgba(212,175,55,.18)}
+.zu-vocal-mode-help{margin:8px 0 0;color:var(--muted,#a99abf);font-size:12px;line-height:1.45}
+.zu-cover-note--local{border:1px solid rgba(212,175,55,.22);background:rgba(212,175,55,.07);color:inherit}

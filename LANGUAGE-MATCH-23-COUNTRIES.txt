@@ -1,0 +1,29 @@
+MUSIC NM LANGUAGE MATCH — 23 COUNTRY / LOCALE PROFILES
+
+1. Indonesia — Bahasa Indonesia (default)
+2. Australia — English (Australia)
+3. Norway — Norwegian Bokmål
+4. Canada — Canadian English
+5. United States — American English
+6. Singapore — Standard Singapore English
+7. New Zealand — New Zealand English
+8. Denmark — Danish
+9. Switzerland — Swiss Standard German
+10. Finland — Finnish
+11. Ireland — Irish English
+12. United Kingdom — British English
+13. Japan — Japanese
+14. South Korea — Korean
+15. Sweden — Swedish
+16. United Arab Emirates — Arabic (UAE/Gulf-compatible)
+17. Belgium — Belgian French
+18. Netherlands — Dutch (Netherlands)
+19. Austria — Austrian Standard German
+20. Spain — Spanish (Spain)
+21. Germany — German (Germany)
+22. France — French (France)
+23. Italy — Italian
+
+Negara target hanya memilih bahasa/varian lirik; ini tidak menargetkan lokasi penonton dan
+bukan jaminan RPM. Prompt memakai adaptasi makna, tata bahasa/idiom, aksara, dan prosodi
+bahasa target. Output tetap perlu ditinjau penutur fasih.

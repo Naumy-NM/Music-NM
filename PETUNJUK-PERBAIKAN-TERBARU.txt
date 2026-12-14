@@ -1,0 +1,9 @@
+MUSIC NM — CATATAN PERBAIKAN TERBARU
+
+Paket ini menggunakan GitHub Pages statis tanpa Cloudflare Worker. Upload audio langsung ke provider mungkin diblokir jika provider tidak mengizinkan CORS untuk origin GitHub Pages.
+
+Cover file lokal: gunakan Kie.ai atau SunoAPI.org. Apiframe Cover: pilih track hasil Apiframe dari Library.
+
+Jangan menaruh API Key di repository. Jangan mengulangi permintaan Cover saat status upload/task belum jelas. Periksa riwayat provider sebelum mengirim ulang.
+
+Panduan deployment ada di README.md.
