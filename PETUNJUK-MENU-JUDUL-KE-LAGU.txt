@@ -1,5 +1,0 @@
-Menu Buat Lagu dari Judul versi produksi V6 telah dipindahkan ke panel inline di halaman Create,
-tepat sebelum Vocal Gender. Lihat README-UTAMA-ID.txt dan LANGUAGE-MATCH-22-COUNTRIES.txt.
-Menu menggunakan bridge provider nyata dalam bundle aplikasi. Setiap generate lirik dapat
-memakai kredit penyedia. Konfigurasi Firebase dan Worker lama sengaja dihapus; isi setelah
-akun pribadi baru siap.
